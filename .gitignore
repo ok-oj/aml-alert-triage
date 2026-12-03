@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data: fetched with `uv run python -m aml_alert_triage.fetch_data`
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

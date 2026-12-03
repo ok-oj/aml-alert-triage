@@ -1,0 +1,46 @@
+{
+  "dataset": {
+    "n_transactions": 5078345,
+    "train_features": "day 1-4",
+    "train_labels": "day 5-9",
+    "test_features": "day 5-9",
+    "test_labels": "day 10-18",
+    "train_accounts": 511540,
+    "test_accounts": 372367,
+    "train_laundering_accounts": 3302,
+    "test_laundering_accounts": 1052,
+    "base_rate_train": 0.006455,
+    "base_rate_test": 0.002825
+  },
+  "ranking": {
+    "auc": 0.657353089054731,
+    "pr_auc": 0.011440899628769326,
+    "base_rate": 0.002825169792167405,
+    "precision_at": {
+      "100": 0.12,
+      "500": 0.04,
+      "1000": 0.023,
+      "2000": 0.0185,
+      "5000": 0.015
+    },
+    "recall_at": {
+      "100": 0.011406844106463879,
+      "500": 0.019011406844106463,
+      "1000": 0.021863117870722433,
+      "2000": 0.03517110266159696,
+      "5000": 0.07129277566539924
+    },
+    "lift_at": {
+      "100": 42.475323193916346,
+      "500": 14.158441064638783,
+      "1000": 8.1411036121673,
+      "2000": 6.548278992395437,
+      "5000": 5.309415399239543
+    },
+    "alerts_for_half_recall": 120319
+  },
+  "model": {
+    "type": "HistGradientBoosting",
+    "iterations": 300
+  }
+}
