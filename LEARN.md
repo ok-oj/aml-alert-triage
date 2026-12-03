@@ -1,8 +1,7 @@
 # How to read this repo
 
-This is the second-hardest of the three projects. Do `ml-foundations` first, and
-`sa-credit-scorecard` second: this one assumes you are comfortable with train/
-test splitting and AUC.
+This is the second-hardest of the three projects. Read `sa-credit-scorecard`
+first: this one assumes you are comfortable with train/test splitting and AUC.
 
 Total first pass: about two hours.
 
